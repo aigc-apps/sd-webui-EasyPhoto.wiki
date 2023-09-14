@@ -1,77 +1,77 @@
 # 一、环境问题
-### 1、Traceback (most recent call last): File "C:\Users\xxx\xxx\sd-webui-EasyPhoto\install.py", line 1, in <module> import launch ModuleNotFoundError: No module named 'launch'
+### 1、ModuleNotFoundError: No module named 'launch'
+具体报错：Traceback (most recent call last): File "C:\Users\xxx\xxx\sd-webui-EasyPhoto\install.py", line 1, in <module> import launch ModuleNotFoundError: No module named 'launch'
 
-Easyphoto是一个WebUI插件，需要安装SDWebui后才可以使用。
+答：Easyphoto是一个WebUI插件，需要安装SDWebui后才可以使用。
 
-## 2、AttributeError: module "insightface' has no attribute "model\_ zoo'
+### 2、AttributeError: module "insightface' has no attribute "model\_zoo'
 
-insightface版本较低，查看是否其他插件要求低版本insightface，可以先关闭其他插件，让easyphoto安装相关依赖。
+答：insightface版本较低，查看是否其他插件要求低版本insightface，可以先关闭其他插件，让easyphoto安装相关依赖。
 
-## 3、RuntimeError: PytorchStreamReader failed reading zip archive: failed finding central directory
+### 3、RuntimeError: PytorchStreamReader failed reading zip archive: failed finding central directory
 
-一般是模型权重没有下完全，需要查看具体的报错然后重新下载相关的模型权重。
+答：一般是模型权重没有下完全，需要查看具体的报错然后重新下载相关的模型权重。
 
-## 4、ModuleNotFoundError: No module named "Cython'
+### 4、ModuleNotFoundError: No module named "Cython'
 
-这个一般是旧版秋叶安装包才会出现的问题，旧版的秋叶安装包不包含Cython，需要更新秋叶安装包。
+答：这个一般是旧版秋叶安装包才会出现的问题，旧版的秋叶安装包不包含Cython，需要更新秋叶安装包。
 
-## 5、requests.exceptions.ConnectionError:HTTPSConnectionPool(host='pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com', port=443):Max retries exceeded with url: /webui/control\_v11f1e\_sd15\_tile.pth (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fb23911cd30>: Failed to establish à new connection: (Errno 1101 Connection timed out'))
+### 5、requests.exceptions.ConnectionError:HTTPSConnectionPool
+具体报错：requests.exceptions.ConnectionError:HTTPSConnectionPool(host='pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com', port=443):Max retries exceeded with url: /webui/control\_v11f1e\_sd15\_tile.pth (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7fb23911cd30>: Failed to establish à new connection: (Errno 1101 Connection timed out'))
 
-这个是没有使用国内网络导致的，关闭代理即可。
+答：这个是没有使用国内网络导致的，关闭代理即可。后续会更新模型到huggingface，在国外的下载速度会快很多。
 
-后续会更新模型到huggingface，在国外的下载速度会快很多。
+### 6、mouth\_mask = face\_skin(input\_image, retinaface\_detection) TypeError: 'NoneType' object is not callable
 
-## 6、mouth\_mask = face\_skin(input\_image, retinaface\_detection) TypeError: 'NoneType' object is not callable
+答：权重没下载全，检查一下easyphoto\_utils.py下列表里的各个权重是否存在。
 
-权重没下载全，检查一下easyphoto\_utils.py下列表里的各个权重是否存在。
+### 7、ModuleNotFoundError: No module named 'venv'
 
-## 7、ModuleNotFoundError: No module named 'venv'
+答：这个一般是旧版秋叶安装包才会出现的问题，旧版的秋叶安装包不包含venv，需要更新秋叶安装包。
 
-这个一般是旧版秋叶安装包才会出现的问题，旧版的秋叶安装包不包含venv，需要更新秋叶安装包。
+### 8、Image size (222447600 pixels) exceeds Limit of 178956970 pixels, could be decompression bomb DOS
 
-## 8、Image size (222447600 pixels) exceeds Limit of 178956970 pixels, could be decompression bomb DOS
+答：图片过大，上传小一些的图片，PIL无法读取太大的图片。
 
-图片过大，上传小一些的图片，PIL无法读取太大的图片。
+### 9、h\_1, w\_1, c\_1 \= np. shape(processed.images\[1\]) IndexError: list index out of range
 
-## 9、h\_1, w\_1, c\_1 \= np. shape(processed.images\[1\]) IndexError: list index out of range
+答：这个是旧版本EasyPhoto在秋叶安装包上的问题，更新新版本即可。
 
-这个是旧版本EasyPhoto在秋叶安装包上的问题，更新新版本即可。
+### 10、urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=7890) 
+具体报错：urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=7890) : Max retries exceeded with url: [http://www.modelscop](http://www.modelscop)e.cn/api/v1/models/damo/cv\_resnet50\_face-detection\_retinaface (Caused bv ResponseError('too manv 502 error responses'))
 
-## 10、urllib3.exceptions.MaxRetryError: HTTPConnectionPool(host='127.0.0.1', port=7890) : Max retries exceeded with url: [http://www.modelscop](http://www.modelscop)e.cn/api/v1/models/damo/cv\_resnet50\_face-detection\_retinaface (Caused bv ResponseError('too manv 502 error responses') )
+答：这是modelscope网络不稳定导致的，可以多重试几次。
 
-这是modelscope网络不稳定导致的，可以多重试几次。
+### 11、stderr: ERROR: Could not install packages due to an OSError: \[WinError 5\] 拒绝访问。
 
-## 11、stderr: ERROR: Could not install packages due to an OSError: \[WinError 5\] 拒绝访问。
+答：如果使用的是秋叶包的话，则是因为没有使用管理员模式运行，右键管理员模式运行即可。
 
-如果使用的是秋叶包的话，则是因为没有使用管理员模式运行，右键管理员模式运行即可。
+### 12、AttributeError: 'Nonetype': object has no attribute 'model\_name'.
 
-## 12、AttributeError: 'Nonetype': object has no attribute 'model\_name'.
+答：重启webui即可。
 
-重启webui即可。
+### 13、RuntimeError: Couldn't install requirements for insightface.
 
-## 13、RuntimeError: Couldn't install requirements for insightface.
+答：在Windows下安装insightface需要注意安装visual studio，在如下链接中下载[Community](https://visualstudio.microsoft.com/zh-hans/vs/community)版本即可[https://visualstudio.microsoft.com/zh-hans/downloads/](https://visualstudio.microsoft.com/zh-hans/downloads/)。安装过程中需要选择C++组件。
 
-在Windows下安装insightface需要注意安装visual studio，在如下链接中下载[Community](https://visualstudio.microsoft.com/zh-hans/vs/community)版本即可[https://visualstudio.microsoft.com/zh-hans/downloads/](https://visualstudio.microsoft.com/zh-hans/downloads/)。
+### 14、template images = eval (selected template images) File "string>", line 0 SyntaxError: invalid syntax
+
+答：没有选中模板图片。需要注意选择模板图片。
+
+### 15、error: Microsoft Visual C++ 14.0 or greater is required. 
+具体报错：error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
+
+答：在Windows下安装insightface需要注意安装visual studio，在如下链接中下载[Community](https://visualstudio.microsoft.com/zh-hans/vs/community)版本即可[https://visualstudio.microsoft.com/zh-hans/downloads/](https://visualstudio.microsoft.com/zh-hans/downloads/)。
 
 安装过程中需要选择C++组件。
 
-## 14、template images = eval (selected template images) File "string>", line 0 SyntaxError: invalid syntax
+### 16、秋叶安装包下载地址：
 
-没有选中模板图片。需要注意选择模板图片。
-
-## 15、error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/
-
-在Windows下安装insightface需要注意安装visual studio，在如下链接中下载[Community](https://visualstudio.microsoft.com/zh-hans/vs/community)版本即可[https://visualstudio.microsoft.com/zh-hans/downloads/](https://visualstudio.microsoft.com/zh-hans/downloads/)。
-
-安装过程中需要选择C++组件。
-
-## 16、秋叶安装包下载地址：
-
-[https://pan.quark.cn/s/d6ee9d78dc5f](https://pan.quark.cn/s/d6ee9d78dc5f)
+答：[https://pan.quark.cn/s/d6ee9d78dc5f](https://pan.quark.cn/s/d6ee9d78dc5f)
 
 # 二、使用问题
 
-## 1、训练中每个参数有什么用：
+### 1、训练中每个参数有什么用：
 
 |  参数名  |  参数解释  |  调整后的影响  |
 | --- | --- | --- |
@@ -86,7 +86,7 @@ insightface版本较低，查看是否其他插件要求低版本insightface，�
 |  rank  |  Lora权重的特征长度，默认为128。  |  影响Lora的表征能力、训练速度、与显存占用： 调大后表征能力变强，容易过拟合，训练速度略微下降，显存占用略微上升。  |
 |  network alpha  |  Lora训练的正则化参数  |  一般为rank的二分之一，参考rank做调整。  |
 
-## 2、预测中每个参数有什么用：
+### 2、预测中每个参数有什么用：
 
 |  参数名  |  参数解释  |  调整后的影响  |
 | --- | --- | --- |
@@ -105,9 +105,9 @@ insightface版本较低，查看是否其他插件要求低版本insightface，�
 |  Apply color shift last  |  是否进行第二次DIffusion后的色彩校正。  |  调节后会影响图片的人像自然程度。  |
 |  Background Restore  |  是否进行背景的重建。  |  开启后可以对人像区域外背景进行重建，在使用动漫化模型时，可以让整个图片更和谐。  |
 
-## 3、感觉不太像
+### 3、感觉不太像
 
-人像相似度受到多个原因影响，训练图片、预测图片、主观因素都会影响。
+答：人像相似度受到多个原因影响，训练图片、预测图片、主观因素都会影响。
 
 首先看训练图片，我们推荐使用 同一个人的 5-20 张头肩照或者半身照进行训练，其中最好包含正面的人像，这样可以让模型更好的学习。并且Easyphoto会在训练一开始 打印所有训练图片的人像相似度，一般来讲，同一个人的人像相似度在0.55-0.70，如果低于该值则说明训练人像本身不够相似，同一个人在不同时期的相片也是不一样的。
 
@@ -115,23 +115,23 @@ insightface版本较低，查看是否其他插件要求低版本insightface，�
 
 另外，人像相似度是一个比较主观的看法，我们推荐使用face id得分来计算相似度，在指标上来看像不像。Easyphoto在人像相似度与美观之间做了平衡，在保留人像特征的情况下，尽量提高人像的相似度，后续我们会持续优化相似度。
 
-## 4、为什么我训练完之后在预测界面没有找到自己的user id
+### 4、为什么我训练完之后在预测界面没有找到自己的user id
 
-需要点击右边的刷新按钮才会刷新出来。
+答：需要点击右边的刷新按钮才会刷新出来。
 
 ![image](https://alidocs.oss-cn-zhangjiakou.aliyuncs.com/res/4jKqmpXJdPbLnw19/img/4cec4978-8699-4aa8-a379-acc278dbe673.png)
 
-## 5、为什么我训练完预测结果图片发虚
+### 5、为什么我训练完预测结果图片发虚
 
-可以尝试关闭Apply Face Fusion After，关闭第二次人脸融合，此时图像不再发虚。
+答：可以尝试关闭Apply Face Fusion After，关闭第二次人脸融合，此时图像不再发虚。
 
-## 6、预测的输出图片在哪里
+### 6、预测的输出图片在哪里
 
-训练好的输出图片在stable-diffusion-webui/outputs/easyphoto-outputs路径下。
+答：训练好的输出图片在stable-diffusion-webui/outputs/easyphoto-outputs路径下。
 
-## 7、训练好的模型在哪里
+### 7、训练好的模型在哪里
 
-训练好的权重文件在stable-diffusion-webui/outputs/easyphoto-user-id-infos中，另外stable-diffusion-webui/models/Lora中也有一份以User id命名的Lora权重。
+答：训练好的权重文件在stable-diffusion-webui/outputs/easyphoto-user-id-infos中，另外stable-diffusion-webui/models/Lora中也有一份以User id命名的Lora权重。
 
 一个user\_id一个文件夹，如果觉得文件大小过大可以进入user\_id/user\_weights删除中间的safetensors文件，以下内容删除不影响正常预测：
 
@@ -139,20 +139,21 @@ stable-diffusion-webui/outputs/easyphoto-user-id-infos/{user\_id}/user\_weights/
 
 stable-diffusion-webui/outputs/easyphoto-user-id-infos/{user\_id}/user\_weights/pytorch\_lora\_weights.safetensors
 
-## 8、训练速度太慢了
+### 8、训练速度太慢了
 
-首先查看自己的显卡，如果显存在24G左右（3090与4090）可以尝试将train batch size调整为4，gradient accumulationsteps调整为1。
+答：首先查看自己的显卡，如果显存在24G左右（3090与4090）可以尝试将train batch size调整为4，gradient accumulationsteps调整为1。
 
 如果显存在16G左右可以尝试将train batch size调整为2，gradient accumulationsteps调整为2。
 
 另外，适当调整validation & save steps也可以加快训练速度，比如从100调整为200。
 
-## 9、下载的权重文件太多了，每次启动都要下载吗
+### 9、下载的权重文件太多了，每次启动都要下载吗
 
-只需要第一次启动的时候下载一次即可，无需重复下载，插件会自动将每个权重放在对应的位置。
+答：只需要第一次启动的时候下载一次即可，无需重复下载，插件会自动将每个权重放在对应的位置。
 
-## 10、总共需要多少权重，以及他们的作用
-
+### 10、总共需要多少权重，以及他们的作用
+单页可能未显示完全，可以往右边拉。
+答：
 |  权重名  |  作用  |  下载地址  |  放置位置  |
 | --- | --- | --- | --- |
 |  ChilloutMix-ni-fp16.safetensors  |  基础的Stable Diffusion模型，在此基础上生成。  |  [https://pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com/webui/ChilloutMix-ni-fp16.safetensors](https://pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com/webui/ChilloutMix-ni-fp16.safetensors)  |  stable-diffusion-webui/models/Stable-diffusion  |
