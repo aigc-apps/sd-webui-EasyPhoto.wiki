@@ -1,6 +1,5 @@
-# FAQ
 # 一、环境问题
-## 1、Traceback (most recent call last): File "C:\Users\xxx\xxx\sd-webui-EasyPhoto\install.py", line 1, in <module> import launch ModuleNotFoundError: No module named 'launch'
+### 1、Traceback (most recent call last): File "C:\Users\xxx\xxx\sd-webui-EasyPhoto\install.py", line 1, in <module> import launch ModuleNotFoundError: No module named 'launch'
 
 Easyphoto是一个WebUI插件，需要安装SDWebui后才可以使用。
 
