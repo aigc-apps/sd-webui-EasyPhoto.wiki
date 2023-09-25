@@ -6,7 +6,7 @@ python launch.py --api
 其它参数按照自己的情况配置即可。此时会启动Webui自带的fastapi。
 
 ### 2、训练fastapi调用
-创建post_train.py，填入下面的代码，其中http://0.0.0.0:7860根据实际情况进行修改，需要填入服务器的ip。
+创建post_train.py，填入下面的代码，其中http://0.0.0.0:7860 根据实际情况进行修改，需要填入服务器的ip。
 
 ```python
 import base64
@@ -65,7 +65,7 @@ python post_train.py your_data_dir
 ```
 
 ### 3、预测fastapi调用
-创建post_infer.py，填入下面的代码，其中http://0.0.0.0:7860根据实际情况进行修改，需要填入服务器的ip。
+创建post_infer.py，填入下面的代码，其中http://0.0.0.0:7860 根据实际情况进行修改，需要填入服务器的ip。
 
 ```python
 import base64
