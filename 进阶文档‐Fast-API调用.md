@@ -130,7 +130,7 @@ if __name__ == '__main__':
 python post_infer.py your_data_dir
 ```
 
-### 4、sdxl文本生成模式-fastapi调用
+### 4、SDXL-fastapi调用
 创建post_infer.py，填入下面的代码，其中```http://0.0.0.0:7860``` 根据实际情况进行修改，需要填入服务器的ip。
 
 ```python
