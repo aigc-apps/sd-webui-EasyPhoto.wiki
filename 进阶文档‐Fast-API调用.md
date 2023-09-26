@@ -152,7 +152,7 @@ def decode_image_from_base64jpeg(base64_image):
 
 def post(encoded_image):
     datas = json.dumps({
-        "user_ids"              : ["guoyanmei"],
+        "user_ids"              : ["your_user_id"],
         "sd_model_checkpoint"   : "Chilloutmix-Ni-pruned-fp16-fix.safetensors",
         "init_image"            : encoded_image,
 
@@ -177,8 +177,7 @@ def post(encoded_image):
         "tabs"                      : 3,
         "seed"                      : -1,
     })
-    #r = requests.post('http://0.0.0.0:7860/easyphoto/easyphoto_infer_forward', data=datas, timeout=1500)
-    r = requests.post('http://114.55.36.13:9999/easyphoto/easyphoto_infer_forward', data=datas, timeout=1500)
+    r = requests.post('http://0.0.0.0:7860/easyphoto/easyphoto_infer_forward', data=datas, timeout=1500)
     data = r.content.decode('utf-8')
     return data
 
