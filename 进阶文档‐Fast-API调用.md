@@ -196,3 +196,4 @@ if __name__ == '__main__':
 ```python
 python post_infer.py input_image_path
 ```
+也可以不使用任何垫图，直接传入 "init_image" : None, 也可以生成。
