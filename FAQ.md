@@ -151,7 +151,10 @@ stable-diffusion-webui/outputs/easyphoto-user-id-infos/{user\_id}/user\_weights/
 
 答：只需要第一次启动的时候下载一次即可，无需重复下载，插件会自动将每个权重放在对应的位置。
 
-### 10、总共需要多少权重，以及他们的作用
+### 10.  训练完的lora 和使用可不可以整体平移
+答：可以的，参考 https://github.com/aigc-apps/sd-webui-EasyPhoto/issues/154 ， 然后Lora可以单独使用，也可以迁移整体内容，在别的机器上使用EasyPhoto
+
+### 11、总共需要多少权重，以及他们的作用
 单页可能未显示完全，可以往右边拉。
 答：
 |  权重名  |  作用  |  下载地址  |  放置位置  |
