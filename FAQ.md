@@ -1,4 +1,7 @@
 # 一、环境问题
+### 0、Autodl 使用官方镜像后遇到 tb-nightly 安装失败
+答：不要使用小李启动器，直接运行 python3 launch.py --port 7860 即可正常启动
+
 ### 1、ModuleNotFoundError: No module named 'launch'
 具体报错：Traceback (most recent call last): File "C:\Users\xxx\xxx\sd-webui-EasyPhoto\install.py", line 1, in <module> import launch ModuleNotFoundError: No module named 'launch'
 
