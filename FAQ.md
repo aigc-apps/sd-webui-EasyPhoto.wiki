@@ -160,6 +160,9 @@ stable-diffusion-webui/outputs/easyphoto-user-id-infos/{user\_id}/user\_weights/
 ### 10.  训练完的lora 和使用可不可以整体平移
 答：可以的，参考 https://github.com/aigc-apps/sd-webui-EasyPhoto/issues/154 ， 然后Lora可以单独使用，也可以迁移整体内容，在别的机器上使用EasyPhoto
 
+### 11. 多人重绘，人脸附近有白色边框
+答：这是一个算法问题，可以通过修改一些参数缓解，具体参考https://github.com/aigc-apps/sd-webui-EasyPhoto/issues/177 讨论
+
 ### 11、总共需要多少权重，以及他们的作用
 单页可能未显示完全，可以往右边拉。
 答：
