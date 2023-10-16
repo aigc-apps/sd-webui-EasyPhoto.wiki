@@ -68,7 +68,10 @@
 
 安装过程中需要选择C++组件。
 
-### 16、秋叶安装包下载地址：
+### 16、SDXL styles插件冲突：Template 1 error： Error info is expected string or bytes-like object
+需要在使用EasyPhoto之前关闭 SDXL styles 插件，否则推理会出问题。
+
+### 17、秋叶安装包下载地址：
 
 答：[https://pan.quark.cn/s/d6ee9d78dc5f](https://pan.quark.cn/s/d6ee9d78dc5f)
 
