@@ -30,7 +30,7 @@
 
 ### 7、ModuleNotFoundError: No module named 'venv'
 
-答：这个一般是旧版秋叶安装包才会出现的问题，旧版的秋叶安装包不包含venv，需要更新秋叶安装包。
+答：这个问题是windows环境的问题，引入是因为使用了modelscope模型，可以参考modelscope的issue， 2023/10/17，他们还未修复，等到modelscope=1.9.3 更新后应该可以修复，参考链接 https://github.com/modelscope/modelscope/issues/572
 
 ### 8、Image size (222447600 pixels) exceeds Limit of 178956970 pixels, could be decompression bomb DOS
 
