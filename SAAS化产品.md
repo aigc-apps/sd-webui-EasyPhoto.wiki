@@ -5,5 +5,5 @@
 - EN
 If you need to build your own app or service using this technology, the EasyPhoto team has already launched related SAAS products on Alibaba Cloud, providing pay-per-use training and inference capabilities, as well as integrated features like elastic scheduling, queuing, querying, and green check(Facial Security Review). You can refer to the following product help documentation and contact us. Note that the SAAS products only provide more convenient and secure API usage, while the algorithm is identical to the open source project. You are welcome to set it up entirely on your own.
 
--DOC
+- DOC
 https://help.aliyun.com/zh/pai/user-guide/overview-of-ai-portraits
