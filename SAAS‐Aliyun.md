@@ -1,3 +1,5 @@
+![L1VzZXJzL3d6aC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvaURpbmdUYWxrLzE3MjQxNzE5NF92Mi9JbWFnZUZpbGVzLzIxMDAxLzE2OTc1MjU3MTc0NjRf5oiq5bGPMjAyMy0xMC0xNyDkuIvljYgyLjU1LjE1LnBuZw==](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/05cb52ec-df23-4daf-9a50-3950abf6de16)
+
 - CN
 如果你需要通过这一技术搭建属于你的app或者服务，EasyPhoto团队在阿里云上已经有相关的SAAS化产品上线，提供按次付费的训练和推理功能，并且集成了弹性调度，队列，查询，绿网等功能，你可以参考以下产品帮助文档，并联系我们，需要注意SAAS 化产品只是提供了更便捷和安全的API使用，算法与开源项目完全一致，你完全可以自己搭建。
 
