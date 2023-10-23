@@ -1,0 +1,1 @@
++ 在 CPU 上加载 SD WebUI 的模型：EasyPhoto 训练所采用的模型与 SD WebUI 中加载的模型并不一致，因此可以在启动 SD WebUI 的时候添加上 `--use-cpu all --no-half` 命令参数，将 SD WebUI 的模型加载到 CPU 上。若默认的 Stable Diffusion checkpoint 为 SD1，可以节约 3G 左右的 GPU 显存以进行 EasyPhoto 训练。若使用上述操作，我们建议用户等待 EasyPhoto 训练完成后，再重新正常启动 SD WebUI 以使用其他功能。
