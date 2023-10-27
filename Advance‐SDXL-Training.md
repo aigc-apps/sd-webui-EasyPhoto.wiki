@@ -1,2 +1,21 @@
-+ 在 CPU 上加载 SD WebUI 的模型：EasyPhoto 训练所采用的模型与 SD WebUI 中加载的模型并不一致，因此可以在启动 SD WebUI 的时候添加上 `--use-cpu all --no-half` 命令参数，将 SD WebUI 的模型加载到 CPU 上。若默认的 Stable Diffusion checkpoint 为 SD1，可以节约 3G 左右的 GPU 显存以进行 EasyPhoto 训练。若使用上述操作，我们建议用户等待 EasyPhoto 训练完成后，再（使用正常命令参数）重启 SD WebUI 以使用其他功能。**注意**：`--use-cpu all` 与 `--xformers` 有关的命令参数相冲突，需要将其关闭，训练脚本会自动启动 `xformers` （如果环境中已经安装）。
+# ！！必读！！
+Linux或Window 必须按照下列启动项，重启服务才可以完成XL训练(默认参数需要24G显存)。 训练后如果需要推理，则需要使用正常的再次启动项重启服务。
+
+## Window启动项设置
+## Linux启动项设置
+### 训练启动项 **--use-cpu all --no-half**， 运行  python launch.py --use-cpu all --no-half
+### 推理启动项 **无**,  运行  python launch.py
 + SDXL LoRA 训练：推荐关闭 `validation`。此外，设置 `rank=64` 以及 `network alpha=32` 可以在 24G 的显卡训练；设置 `rank=32` 以及 `network alpha=16` 可以在 20G 的显卡训练。
+
+# 测评结果
+1. 我们在内部发布了一次双盲测试，当前 commitid 为 的版本的效果测聘，sdxl 和 原1.5版本你对比结果如下。
+2. 同时我们提供了相关的显存使用情况和速度。
+## 效果对比
+## 资源占用
+
+
+# 示例展示
+@hkz 5张对比图
+
+# 答疑联系
+该功能为高级功能，对显存，环境要求较高，用户如遇到问题，请联系 wuziheng 和 hkz
