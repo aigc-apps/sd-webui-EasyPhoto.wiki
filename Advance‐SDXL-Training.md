@@ -3,8 +3,10 @@
 + SDXL LoRA 训练：在使用下方的启动项启动服务后，推荐关闭 `validation`。此外，设置 `rank=64` 以及 `network alpha=32` 可以在 24G 的显卡训练；设置 `rank=32` 以及 `network alpha=16` 可以在 20G 的显卡训练。
 ## Window启动项设置
 ## Linux启动项设置
-### 训练启动项 **--use-cpu all --no-half**， 运行  python launch.py --use-cpu all --no-half
-### 推理启动项 **无**,  运行  python launch.py
+### 训练启动项 **--use-cpu all --no-half**， 
+如需训练，webui服务启动按照 python launch.py --use-cpu all --no-half
+### 推理启动项 **无**,  
+如果需要推理，训练后，**重新启动webui服务**，运行 python launch.py
 
 
 # 测评结果
