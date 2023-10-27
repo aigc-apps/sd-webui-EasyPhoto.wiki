@@ -14,7 +14,7 @@
 2. 同时我们提供了相关的显存使用情况和速度。
 ## 效果对比
 ## 资源占用
-* A10 rank32_alpha16, training 3.33s/iter
+* A10 rank32_alpha16, training 3.33s/iter, GPUMemory 18.4G
 
 
 # 示例展示
