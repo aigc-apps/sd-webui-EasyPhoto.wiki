@@ -3,7 +3,7 @@
 + SDXL LoRA 训练：在使用下方的启动项启动服务后，推荐关闭 `validation`。此外，设置 `rank=64` 以及 `network alpha=32` 可以在 24G 的显卡训练；设置 `rank=32` 以及 `network alpha=16` 可以在 20G 的显卡训练。
 + 上传训练的人物头像需要分辨率尽可能的高 (1024*1024) 以上。
 ## 1.1 Window启动项设置
-我们以秋叶包的绘世为例子，需要用户在启动前手动设置以下两个部分。感谢 @dancemanUK 提供操作流程图！
+我们以秋叶包的绘世为例子，需要用户在启动前手动设置以下两个部分（需将新人改成专家模式）。感谢 @[dancemanUK](https://github.com/dancemanUK) 提供操作流程图！
 ![L1VzZXJzL3d6aC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvaURpbmdUYWxrLzE3MjQxNzE5NF92Mi9JbWFnZUZpbGVzLzE2OTgzNzc0NjM0OTNfNkU2MkJFQUEtNzkyMy00OTNBLThCQTQtODIyNjEzM0VFMTg0LnBuZw==](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/b5c1825f-ab10-45bf-bb81-2e1116cd7846)
 ![L1VzZXJzL3d6aC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvaURpbmdUYWxrLzE3MjQxNzE5NF92Mi9JbWFnZUZpbGVzLzE2OTgzNzc2MjY4NjhfMDcxNjVDMjgtN0U3OS00ODhCLTlBM0ItNDQ4MEE5M0MyQUI4LnBuZw==](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/97bbd158-4cd4-44ee-ac7e-66793bbf20ea)
 
