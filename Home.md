@@ -14,3 +14,6 @@ Read [SDXL-training](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/Advanc
 
 ## 5.Aliyun-SAAS
 Read [SAAS-Aliyun](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SAAS%E2%80%90Aliyun) Here!
+
+## 6.AnyID
+Read [AnyID](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/AnyID) Here!
