@@ -12,7 +12,7 @@ AnyID仍遵循EasyPhoto中的LoRA训练+ControlNet-based inpaint 链路。
 
 ##### Main 图片示例
 
-
+![main-case](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/main-case.png)
 
 #### 推理
 
