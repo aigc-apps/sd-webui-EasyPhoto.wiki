@@ -1,10 +1,11 @@
 # 1. ！！必读！！
 * 训练显存要求：24G VRAM 可以按照默认参数完成训练；20G VRAM 可以设置 `rank=32` 以及 `network alpha=16` 完成训练。**为了避免训练因为显存不足而中断，请耐心等待训练完成后，再进行 EasyPhoto Inference 或者 SD Web UI 上的操作（如 txt2img 等）**。
 * 训练数据要求：训练图片的分辨率尽可能得高 (1024*1024 以上)，并确保人物头像在图片中的占比足够大（一半以上）。
-* 其他注意事项：SDXL 训练请勿开启 `validation` 选项。
+* 其他注意事项：SDXL 训练请勿开启 `validation` 选项。如果还遇到显存不足的情况，请参考 5。
 
 # 2. 示例展示
 <img width="788" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/3995c8b6-ae1d-42d6-a34a-8c7393e3235d">
+
 @hkz 5张对比图
 
 # 3. 测评结果
@@ -18,7 +19,7 @@
 该功能为高级功能，对显存，环境要求较高，用户如遇到问题，请联系 wuziheng 和 hkz
 
 # 5. 训练显存优化
-SD Web UI 除了 Stable Diffusion Checkpoint 外，还预先在 GPU 中加载了 CodeFormer，通过下面的设置，可以再节约 1.5G 左右的 VRAM 用于训练。
+SD Web UI 除了 Stable Diffusion Checkpoint 外，还预先在 GPU 中加载了 CodeFormer 等模型，通过下面的设置，可以再节约 1.5G 左右的 VRAM 用于训练。
 ## 5.1 Window启动项设置
 我们以秋叶包的绘世为例子，需要用户在启动前手动设置以下两个部分（需将新人改成专家模式）。感谢 @[dancemanUK](https://github.com/dancemanUK) 提供操作流程图！
 ![L1VzZXJzL3d6aC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvaURpbmdUYWxrLzE3MjQxNzE5NF92Mi9JbWFnZUZpbGVzLzE2OTgzNzc0NjM0OTNfNkU2MkJFQUEtNzkyMy00OTNBLThCQTQtODIyNjEzM0VFMTg0LnBuZw==](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/b5c1825f-ab10-45bf-bb81-2e1116cd7846)
