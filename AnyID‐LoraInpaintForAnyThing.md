@@ -57,7 +57,7 @@ cd LightGlue
 python -m pip install -e .
 ```
 
-- 如windows环境未安装wget / unzip 命令，请手动下载并解压上方链接的zip包，在所用的python环境下运行 python -m pip install -e . 命令。
+- 如windows环境未安装wget / unzip 命令，请手动下载并解压上方链接的zip包，在所用的python环境下，终端进入刚才解压的文件夹的目录，并 运行 python -m pip install -e . 命令。
 
 - 秋叶安装包，单机右上角的启动命令提示符来进入终端。
 ![qiuye](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/qiuye.png)
