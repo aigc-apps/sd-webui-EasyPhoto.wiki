@@ -1,8 +1,14 @@
-anyid 旨在将现有的EasyPhoto链路扩展到任意的商品、动物等Id上。并将持续优化算法效果。
+anyid ： 训练某一物体的Lora 并应用在其他图片上更好的绘制
 
-您可以用AnyID分支进行任意物体的LoRA训练，来进行指定ID的文生图/图生图等任务。
+**定位：**
 
-AnyID的推理目前仅支持，相似形状的衣物/物体 替换，算法仍在持续优化中，欢迎关注试用～
+- 您可以用AnyID分支进行简便的物品（商品，衣物，动物）的LoRA训练
+- 可以在上传的图片中涂抹部分区域使用训练好的物品进行替换，例如下图的猫猫就是训练的作者自己的猫猫。
+
+![iwEcAqNqcGcDAQTRBJIF0QJSBrAPN9JrJndOvwUzzeALKU0AB9IKRuCqCAAJomltCgAL0gADXPI jpg_720x720q90](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/cb723ed3-5fdd-4fdc-8d36-4cf39a8f200f)
+
+**注意：**
+**AnyID的推理目前仅支持，相似形状的衣物/物体 替换，算法仍在持续优化中，欢迎关注试用～**
 
 ### 环境安装
 
