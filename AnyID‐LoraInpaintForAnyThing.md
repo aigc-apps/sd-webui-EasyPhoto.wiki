@@ -66,6 +66,7 @@ python -m pip install -e .
 ##### 1. 安装AnyId
 
 - 【方式1】从WebUI 的网址下载安装
+![install](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/install.png)
 - 【方式2】手动下载 EasyPhoto 代码文件包，并参考上面的步骤切换到anyid分支
 
 ### 算法概述
