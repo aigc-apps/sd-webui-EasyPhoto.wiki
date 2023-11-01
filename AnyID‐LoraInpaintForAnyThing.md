@@ -34,7 +34,7 @@ git branch -a
 若没有anyid 分支，请键入 git feth origin 拉取远程分支
 
 ```
-git fetch origin
+git fetch
 ```
 
 Step2: 切换分支
@@ -57,11 +57,14 @@ cd LightGlue
 python -m pip install -e .
 ```
 
+- 如windows环境未安装wget / unzip 命令，请手动下载并解压上方链接的zip包，在所用的python环境下运行 python -m pip install -e . 命令。
+
 - 秋叶安装包，单机右上角的启动命令提示符来进入终端。
 ![qiuye](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/qiuye.png)
+
 **执行完上述步骤后启动WebUI即可。**
 
-- 如遇LightGlue模型下载问题，可手动下载如下两个文件并放置在提示的目录里（可能需要修改相应的文件名）
+- 如启动后，遇LightGlue模型下载问题，可手动下载如下两个文件并放置在提示的目录里（可能需要修改相应的文件名）
   - superpoint_v1.pth: https://pai-vision-data-sh.oss-cn-shanghai.aliyuncs.com/aigc-data/easyphoto/models/superpoint_v1.pth
   - superpoint_lightglue.pth: https://pai-vision-data-sh.oss-cn-shanghai.aliyuncs.com/aigc-data/easyphoto/models/superpoint_lightglue.pth
 
