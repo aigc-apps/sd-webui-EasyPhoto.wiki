@@ -78,6 +78,10 @@ python -m pip install -e .
 ![install](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/install.png)
 - 【方式2】手动下载 EasyPhoto 代码文件包，并参考上面的步骤切换到anyid分支
 
+##### 2. 安装LightGlue
+
+同上方介绍。
+
 ### 算法概述
 
 AnyID仍遵循EasyPhoto中的LoRA训练+ControlNet-based inpaint 链路。
