@@ -16,4 +16,4 @@ Read [SDXL-training](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/Advanc
 Read [SAAS-Aliyun](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SAAS%E2%80%90Aliyun) Here!
 
 ## 6.AnyID
-Read [AnyID](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/AnyID%E2%80%90%E4%BB%BB%E6%84%8F%E7%89%A9%E5%93%81Lora%E9%87%8D%E7%BB%98) Here!
+Read [AnyID](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/AnyID%E2%80%90LoraInpaintForAnyThing) Here!
