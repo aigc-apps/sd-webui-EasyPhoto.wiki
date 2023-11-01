@@ -1,4 +1,70 @@
 anyid 旨在将现有的EasyPhoto链路扩展到任意的商品、动物等Id上。并将持续优化算法效果。
+您可以用AnyID分支进行任意物体的LoRA训练，来进行指定ID的文生图/图生图等任务。
+AnyID的推理目前仅支持，相似形状的衣物/物体 替换，算法仍在持续优化中，欢迎关注～
+
+### 环境安装
+
+您可以直接使用分支Readme提供的镜像，一键拉起anyid分支的使用。
+
+（使用前请进入EasyPhoto目录 git pull 至最新版）
+
+也可以通过下面的方式进行手动的安装。
+
+#### 已安装EasyPhoto
+
+如您已经下载并体验了EasyPhoto插件的人脸版本（main），您可进入EasyPhoto 安装目录进行分支的切换来使用：
+
+##### 1. 切换分支
+
+Step1: 进入EasyPhoto所在目录，键入git branch -a 查看本地及远程的所有分支。
+
+```bash
+git branch -a
+```
+![git1](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/git1.png)
+
+若没有anyid 分支，请键入 git feth origin 拉取远程分支
+
+```
+git fetch origin
+```
+
+Step2: 切换分支
+
+```
+ git checkout -b anyid remotes/origin/anyid
+```
+![git2](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/git2.png)
+
+##### 2. 安装LightGlue
+
+LightGlue官网地址：https://github.com/cvg/LightGlue
+
+在终端中，（任意目录）运行下面的命令，来安装LightGlue（请注意需要安装在启动webui所在的python目录）
+
+```bash
+wget https://pai-vision-data-sh.oss-cn-shanghai.aliyuncs.com/aigc-data/easyphoto/models/LightGlue.zip
+unzip LightGlue.zip
+cd LightGlue
+python -m pip install -e .
+```
+
+- 秋叶安装包，单机右上角的启动命令提示符来进入终端。
+![qiuye](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/qiuye.png)
+**执行完上述步骤后启动WebUI即可。**
+
+- 如遇LightGlue模型下载问题，可手动下载如下两个文件并放置在提示的目录里（可能需要修改相应的文件名）
+  - superpoint_v1.pth: https://pai-vision-data-sh.oss-cn-shanghai.aliyuncs.com/aigc-data/easyphoto/models/superpoint_v1.pth
+  - superpoint_lightglue.pth: https://pai-vision-data-sh.oss-cn-shanghai.aliyuncs.com/aigc-data/easyphoto/models/superpoint_lightglue.pth
+
+![download](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/download.png)
+
+#### 未安装EasyPhoto
+
+##### 1. 安装AnyId
+
+- 【方式1】从WebUI 的网址下载安装
+- 【方式2】手动下载 EasyPhoto 代码文件包，并参考上面的步骤切换到anyid分支
 
 ### 算法概述
 
