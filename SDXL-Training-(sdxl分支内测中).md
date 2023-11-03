@@ -13,7 +13,7 @@
 2. 同时我们提供了相关的显存使用情况和速度。
 ## 3.1 效果对比
 ## 3.2 资源占用
-* A10 rank32_alpha16, training 3.33s/iter, GPUMemory 18.4G
+* A10 rank32_alpha16, training 3.33s/iter, 20.35G VRAM
 
 # 4. 答疑联系
 该功能为高级功能，对显存，环境要求较高，用户如遇到问题，请联系 wuziheng 和 hkz
