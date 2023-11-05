@@ -6,6 +6,16 @@
 # 2. 示例展示
 <img width="788" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/3995c8b6-ae1d-42d6-a34a-8c7393e3235d">
 
+用户效果展示
+
+@Ye
+<img width="1080" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/a2f02d99-1da0-4aa3-bf58-70b8e267fb06">
+
+@[dancemanUK](https://github.com/dancemanUK)
+<img width="857" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/de306ecc-ee77-497d-b476-464d7631ccce">
+
+
+
 @hkz 5张对比图
 
 # 3. 测评结果
