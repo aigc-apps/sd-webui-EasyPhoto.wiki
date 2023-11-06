@@ -37,8 +37,7 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
     </td>
     <td>
       <video width="320" height="240" controls>
-        <source src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/aafe2ac3-9236-4722-85de-d221acc78eff" type="video/mp4">
-        您的浏览器不支持视频播放。
+        <source src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/00023.mp4" type="video/mp4">
       </video>
     </td>
   </tr>
