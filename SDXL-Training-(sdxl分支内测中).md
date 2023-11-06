@@ -4,6 +4,10 @@
 * 其他注意事项：SDXL 训练请勿开启 `validation` 选项。如果还遇到显存不足的情况，请参考 [#5-训练显存优化](#5-训练显存优化)。
 
 # 2. 示例展示
+提示词 (easyphoto_face, easyphoto, 1person) + LoRA 直出效果对比
+<img width="1137" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/e21764ef-8404-40f1-8b29-6c56c225c666">
+
+EasyPhoto 推理对比
 <img width="788" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/3995c8b6-ae1d-42d6-a34a-8c7393e3235d">
 
 用户效果展示（文生图 + LoRA）
