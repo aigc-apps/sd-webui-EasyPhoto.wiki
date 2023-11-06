@@ -10,7 +10,7 @@ Read [Training Accelerator](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki
 Read [Infer Accelerator](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/%E8%BF%9B%E9%98%B6%E6%96%87%E6%A1%A3%E2%80%90%E9%A2%84%E6%B5%8B%E5%8A%A0%E9%80%9F) Here!
 
 ## 4.SDXL-Training
-Read [SDXL-training](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SDXL-Training-(sdxl%E5%88%86%E6%94%AF%E5%86%85%E6%B5%8B%E4%B8%AD)) Here!
+Read [SDXL-training](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SDXL) Here!
 
 ## 5.Aliyun-SAAS
 Read [SAAS-Aliyun](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SAAS%E2%80%90Aliyun) Here!
