@@ -5,9 +5,10 @@
 * Image2Video ：使用指定user_id + 模板图片 + 描述， 进行人脸图片的动态视频生成。
 * Video2Video ：使用指定user_id 完成视频换脸
 
+PS:如果你不熟悉分支安装，可以跳到[#分支安装说明](# 分支安装说明)，查询具体安装方案，使用该功能默认用户已经完成了EasyPhoto人脸模型的训练。
+
 ## 启动项 **必须打开 --xformers 启动项，否则24G显存都会爆**
 
-PS:如果你不熟悉分支安装，可以跳到[#分支安装说明](# 分支安装说明)，查询具体安装方案，使用该功能默认用户已经完成了EasyPhoto人脸模型的训练。
 
 ## UI 简介
 下图是Text2Video的翻译简介。
@@ -29,9 +30,15 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 #### 单图模式
 * 与Text2Video类似，不同的是用户会输入一张图作为封面图，然后将Text2Video.1使用文本生成视频，改为使用输入图片作为初始的init_latent并指定一定系数的随机衰减构成[init_latent,...]构成初始化的潜变量，结合文本prompt监督，生成Text2Video.1的视频。
 
-![20230824162217](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/68ec6784-ed7c-4e6f-be88-f53252d4c195)
-
-https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/aafe2ac3-9236-4722-85de-d221acc78eff
+<table>
+  <tr>
+    <td><img src="[image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/68ec6784-ed7c-4e6f-be88-f53252d4c195)" alt="图片描述"></td>
+    <td><video width="320" height="240" controls>
+      <source src="[video](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/aafe2ac3-9236-4722-85de-d221acc78eff)" type="video/mp4">
+      您的浏览器不支持视频播放。
+    </video></td>
+  </tr>
+</table>
 
 
 
