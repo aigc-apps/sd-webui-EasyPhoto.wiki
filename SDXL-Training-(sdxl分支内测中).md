@@ -1,17 +1,19 @@
 # 1. ！！必读！！
-* 训练显存要求：24G VRAM 可以按照默认参数完成训练；22G VRAM 可以设置 `rank=32` 以及 `network alpha=16` 完成训练；20G VRAM 可以设置 `rank=16` 以及 `network alpha=8` 完成训练。**为了避免训练因为显存不足而中断，请耐心等待训练完成后，再进行 EasyPhoto Inference 或者 SD Web UI 上的操作（如 txt2img 等）**。
+* 训练显存要求：24G VRAM(显存) 可以按照默认参数完成训练；22G VRAM 可以设置 `rank=32` 以及 `network alpha=16` 完成训练；20G VRAM 可以设置 `rank=16` 以及 `network alpha=8` 完成训练。**为了避免训练因为显存不足而中断，请耐心等待训练完成后，再进行 EasyPhoto Inference 或者 SD Web UI 上的操作（如 txt2img 等）**。
 * 训练数据要求：训练图片的分辨率尽可能得高 (1024*1024 以上)，并确保人物头像在图片中的占比足够大（一半以上）。
 * 其他注意事项：SDXL 训练请勿开启 `validation` 选项。如果还遇到显存不足的情况，请参考 [#5-训练显存优化](#5-训练显存优化)。
 
 # 2. 示例展示
-提示词 (easyphoto_face, easyphoto, 1person) + LoRA 直出效果对比
+## SDXL-Lora 文生图
+直接使用EasyPhoto训练出的SDXL的Lora模型，用于SDWebUI文生图**效果优秀** ，提示词 (easyphoto_face, easyphoto, 1person) + LoRA 
 <img width="1137" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/e21764ef-8404-40f1-8b29-6c56c225c666">
 
-EasyPhoto 推理对比
+## EasyPhoto 推理对比
+使用EasyPhoto 推理界面可以正常使用之前的所有功能
 <img width="788" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/3995c8b6-ae1d-42d6-a34a-8c7393e3235d">
 
-用户效果展示（文生图 + LoRA）
-
+## 内测用户效果展示（文生图 + LoRA）
+已征求相关测试同学同意
 @Ye
 <img width="1080" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/a2f02d99-1da0-4aa3-bf58-70b8e267fb06">
 
@@ -19,13 +21,12 @@ EasyPhoto 推理对比
 <img width="857" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/de306ecc-ee77-497d-b476-464d7631ccce">
 
 # 3. 测评结果
-1. 我们在内部发布了一次双盲测试，当前 commitid 为 的版本的效果测评，sdxl 和 原1.5版本对比结果如下。
-2. 同时我们提供了相关的显存使用情况和速度。
-## 3.1 效果对比
-## 3.2 性能对比
-在相同情况并使用默认参数下，SDXL 和 SD1 的性能对比:
-+ 训练：SDXL 的训练时间约为 SD1 的 2.33 倍 (15min -> 35min)。
-+ 推理：SDXL 的 VRAM 峰值较 SD1 约高 3G (14.6 G -> 17.5 G)；在完成初始化后，SDXL 的推理时间比 SD1 快 10s (57s -> 47s)。
+1. 我们在内部发布了一次双盲测试，当前 commitid 为 的版本的效果测评，sdxl 和 原1.5版本对比结果如下, 待发布。
+2. 同时我们提供了相关的显存使用情况和速度,在相同情况并使用默认参数下，SDXL 和 SD1 的性能对比:
+|A100| 训练时间(s) | 峰值显存(GB) | 推理时间(s) | 推理峰值显存(GB) |
+|----------|----------|----------|----------|----------|
+| SD1.5 | | 900 | - | 57 | 14.6 |
+| SDXL | 2100 | 20 | 47 | 17.5 |
 
 # 4. 答疑联系
 该功能为高级功能，对显存，环境要求较高，用户如遇到问题，请联系 wuziheng 和 hkz
