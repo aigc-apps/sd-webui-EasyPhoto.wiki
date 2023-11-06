@@ -30,20 +30,6 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 #### 单图模式
 * 与Text2Video类似，不同的是用户会输入一张图作为封面图，然后将Text2Video.1使用文本生成视频，改为使用输入图片作为初始的init_latent并指定一定系数的随机衰减构成[init_latent,...]构成初始化的潜变量，结合文本prompt监督，生成Text2Video.1的视频。
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/68ec6784-ed7c-4e6f-be88-f53252d4c195" alt="images">
-    </td>
-    <td>
-      <video width="320" height="240" controls>
-        <source src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/00023.mp4" type="video/mp4">
-      </video>
-    </td>
-  </tr>
-</table>
-
-
 
 #### 首尾图模式
 * 与单图模式类似，但需要传首尾图，修改了潜变量的初始化，从单图的init_latent 变成首图和尾图的插值 构成的 [init_latent, ... ,end_latent]作为初始化。从而能生成连贯的从初始图到输出图的变化视频，
@@ -52,6 +38,7 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 ## Video2Video
 ### 原理与功能
 * 原理与Text2Video相同，去掉了使用AnimateDiff生成视频的步骤1，直接进行步骤2/3
+下图是一个使用EasyPhoto换脸后的结果。
 
 # 分支安装说明
 ## 已安装EasyPhoto
