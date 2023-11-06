@@ -16,7 +16,6 @@ Step1: 进入EasyPhoto所在目录，键入git branch -a 查看本地及远程�
 ```bash
 git branch -a
 ```
-![git1](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/git1.png)
 
 若没有 feature/keyframe_video 分支，请键入 git feth origin 拉取远程分支
 
