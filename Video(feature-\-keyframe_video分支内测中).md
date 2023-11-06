@@ -28,6 +28,10 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 #### 单图模式
 * 与Text2Video类似，不同的是用户会输入一张图作为封面图，然后将Text2Video.1使用文本生成视频，改为使用输入图片作为初始的init_latent并指定一定系数的随机衰减构成[init_latent,...]构成初始化的潜变量，结合文本prompt监督，生成Text2Video.1的视频。
 
+![20230824162217](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/68ec6784-ed7c-4e6f-be88-f53252d4c195)
+https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/aafe2ac3-9236-4722-85de-d221acc78eff
+
+
 
 
 #### 首尾图模式
