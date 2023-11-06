@@ -34,9 +34,9 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 #### 首尾图模式
 * 与单图模式类似，但需要传首尾图，修改了潜变量的初始化，从单图的init_latent 变成首图和尾图的插值 构成的 [init_latent, ... ,end_latent]作为初始化。从而能生成连贯的从初始图到输出图的变化视频，
 
-| first | end | GIF |
-| --- | --- | --- |
-| ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/18.jpg) | ![GIF](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/00024.gif) |
+| first | end | GIF | prompt |
+| --- | --- | --- | --- |
+| ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/18.jpg) | ![gif](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/00024.gif) | 1girl，elegent，smiles，Gentle Autumn Sunshine |
 
 
 
