@@ -7,9 +7,9 @@
 ## 安装说明
 ### 已安装EasyPhoto
 
-如您已经下载并体验了EasyPhoto插件的人脸版本（main），您可进入EasyPhoto 安装目录进行分支的切换来使用：
+如您已经下载并体验了EasyPhoto插件的人脸版本（main），您可进入EasyPhoto 安装目录进行分支的切换来使用（或者备份原来文件夹，然后走未安装的方案重装）：
 
-#### 1. 切换分支
+#### 代码切换分支
 
 Step1: 进入EasyPhoto所在目录，键入git branch -a 查看本地及远程的所有分支。
 
