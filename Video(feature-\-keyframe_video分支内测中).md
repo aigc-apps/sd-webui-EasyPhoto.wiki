@@ -32,10 +32,10 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 
 <table>
   <tr>
-    <td><img src="[image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/68ec6784-ed7c-4e6f-be88-f53252d4c195)" alt="图片描述"></td>
+    <td><img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/68ec6784-ed7c-4e6f-be88-f53252d4c195" alt="图片描述"></td>
     <td><video width="320" height="240" controls>
-      <source src="[video](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/aafe2ac3-9236-4722-85de-d221acc78eff)" type="video/mp4">
-      您的浏览器不支持视频播放。
+      <source src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/aafe2ac3-9236-4722-85de-d221acc78eff" type="video/mp4">
+
     </video></td>
   </tr>
 </table>
