@@ -39,7 +39,7 @@
 
 
 # 4. 训练显存优化(非必须)
-SD Web UI 除了 Stable Diffusion Checkpoint 外，还预先在 GPU 中加载了 CodeFormer 等模型，通过下面的设置，可以再节约 1.5G 左右的 VRAM 用于训练。
+SD Web UI 除了 Stable Diffusion Checkpoint 外，还预先在 GPU 中加载了 CodeFormer 等模型，通过下面的设置，可以再节约 1.5G 左右的 VRAM 用于训练，可以采用西面的修改启动项实现，但训练和推理需要切换启动项。
 ## 4.1 Window启动项设置
 我们以秋叶包的绘世为例子，需要用户在启动前手动设置以下两个部分（需将新人改成专家模式）。感谢 @[dancemanUK](https://github.com/dancemanUK) 提供操作流程图！
 ![L1VzZXJzL3d6aC9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvaURpbmdUYWxrLzE3MjQxNzE5NF92Mi9JbWFnZUZpbGVzLzE2OTgzNzc0NjM0OTNfNkU2MkJFQUEtNzkyMy00OTNBLThCQTQtODIyNjEzM0VFMTg0LnBuZw==](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/b5c1825f-ab10-45bf-bb81-2e1116cd7846)
