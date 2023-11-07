@@ -49,9 +49,9 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 ### 原理与功能
 * 原理与Text2Video相同，去掉了使用AnimateDiff生成视频的步骤1，直接进行步骤2/3， 有一些原视频太大，我们不得不做一些压缩，用户可以下载原链接自行比较，网页做示意用。
 
-| src | input | output |
+| src | output | link |
 | --- | --- | --- | 
-|[原视频链接](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/luomajiari_2530.gif)| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/luomajiari_2530_3s.gif" width="400"> |  <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/33s.gif" width="400"> | 
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/luomajiari_2530_3s.gif" width="400"> |  <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/33s.gif" width="400"> | [原视频链接](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/luomajiari_2530.gif)|
 
 
 
