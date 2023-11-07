@@ -17,7 +17,7 @@ PS:如果你不熟悉分支安装，可以跳到[#分支安装说明](# 分支�
 # 功能说明
 ## Text2Video
 ### 原理与功能
-原理：我们通过集成AnimateDiff[repo](https://github.com/continue-revolution/sd-webui-animatediff)算法到EasyPhoto插件，实现整个视频片段上顺滑的人脸生成。
+原理：我们通过集成AnimateDiff [repo](https://github.com/continue-revolution/sd-webui-animatediff)算法的跨帧Attention技术到EasyPhoto插件，实现整个视频片段上顺滑的人脸生成。
 1. 在Text2Video功能中,我们首先使用(AnimateDiff设置的SD模型 + mm_sd_v15_v2.ckpt(Animate运动先验模型))，以及用户设定的prompt 和 AnimateDiff相关参数，生成一段顺滑的带有人脸的视频。
 2. 在生成的视频上逐帧进行EasyPhoto的前处理，然后对视频按照AnimateDiff的设置，使用 (EP选择的SD模型 + AnimateDiff priormodel + UserLora) 进行视频片段上的人脸重绘，用于和指定ID足够相似的顺滑的人脸。
 3. 在重绘后的结果上，逐帧进行EasyPhoto的后处理，提升人脸的美观度和全局的和谐程度
@@ -40,8 +40,8 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 | first | end | GIF | prompt |
 | --- | --- | --- | --- |
 | ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/18.jpg) |  | 1girl，elegent，smiles，Gentle Autumn Sunshine |
-
-
+| ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png) |  | 1girl，elegent，smiles，shininglight |
+| ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_1img/mengnalisha.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png) |  | 1girl，elegent，smiles，from elegent to spotlight, dark to shining|
 
 ## Video2Video
 ### 原理与功能
