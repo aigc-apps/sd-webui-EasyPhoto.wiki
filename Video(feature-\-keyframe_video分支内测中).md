@@ -48,7 +48,11 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 ## Video2Video
 ### 原理与功能
 * 原理与Text2Video相同，去掉了使用AnimateDiff生成视频的步骤1，直接进行步骤2/3
-下图是一个使用EasyPhoto换脸后的结果。
+
+| input | output |
+| --- | --- | 
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="400"> |  <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/33s.gif" width="400"> | 
+
 
 # 分支安装
 ## 已安装EasyPhoto
