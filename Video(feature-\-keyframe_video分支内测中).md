@@ -23,7 +23,11 @@ PS:如果你不熟悉分支安装，可以跳到[#分支安装说明](# 分支�
 3. 在重绘后的结果上，逐帧进行EasyPhoto的后处理，提升人脸的美观度和全局的和谐程度
 
 ### 结果展示
-https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49dd-87f4-e4d21842e264
+
+| GIF | prompt |
+| --- | --- |
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="400"> | 1girl, smile, elegent|
+
 
 ## Image2Video
 ### 原理与功能
@@ -32,7 +36,8 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 
 | first | GIF | prompt |
 | --- | --- | --- |
-|[first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_1img/mengnalisha.jpg) | - | 1girl, smile, elegent|
+|[first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/00004.gif) | - | A realistic upper-body portrait of a girl sitting at a street corner during a festive evening. She is wearing a casual T-shirt and her expression is one of happiness as she smiles at the viewer, conveying a sense of holiday cheer. The scene is illuminated by the soft glow of street lights and festive decorations, adding a warm and inviting ambiance. The focus is on the girl with a shallow depth of field, highlighting her features and the joyful twinkle in her eyes, while the background buzz of the city adds a dynamic yet cozy backdrop.|
+|[first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/40s3.gif) | - | A realistic upper-body portrait of a girl sitting at a street corner during a festive evening. She is wearing a casual T-shirt and her expression is one of happiness as she smiles at the viewer, conveying a sense of holiday cheer. The scene is illuminated by the soft glow of street lights and festive decorations, adding a warm and inviting ambiance. The focus is on the girl with a shallow depth of field, highlighting her features and the joyful twinkle in her eyes, while the background buzz of the city adds a dynamic yet cozy backdrop.|
 
 #### 首尾图模式
 * 与单图模式类似，但需要传首尾图，修改了潜变量的初始化，从单图的init_latent 变成首图和尾图的插值 构成的 [init_latent, ... ,end_latent]作为初始化。从而能生成连贯的从初始图到输出图的变化视频，
