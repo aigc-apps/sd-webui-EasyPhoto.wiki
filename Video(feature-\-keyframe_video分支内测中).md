@@ -51,7 +51,9 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 
 | input | output |
 | --- | --- | 
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/luomajiari_2530.gif" width="400"> |  <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/33s.gif" width="400"> | 
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/luomajiari_2530_2s.gif" width="400"> |  <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/33s.gif" width="400"> | 
+
+有一些原视频太大，我们不得不做一些压缩，仅做示意用。
 
 
 # 分支安装
