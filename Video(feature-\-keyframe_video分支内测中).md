@@ -39,9 +39,9 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 
 | first | end | GIF | prompt |
 | --- | --- | --- | --- |
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="100"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/18.jpg" width="100"> | <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/0a29d8c2-8ba0-47b8-8a62-c8332fab12e7" width="100"> | 1girl，elegent，smiles，Gentle Autumn Sunshine |
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="100"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png" width="100"> | <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/beb3f4f7-fce1-4505-931a-e85dcf51a287" width="100"> | 1girl，elegent，smiles，shininglight |
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_1img/mengnalisha.jpg" width="100"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png" width="100"> | | 1girl，elegent，smiles，from elegent to spotlight, dark to shining|
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="100"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/18.jpg" width="200"> | <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/0a29d8c2-8ba0-47b8-8a62-c8332fab12e7" width="200"> | 1girl，elegent，smiles，Gentle Autumn Sunshine |
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="100"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png" width="200"> | <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/beb3f4f7-fce1-4505-931a-e85dcf51a287" width="200"> | 1girl，elegent，smiles，shininglight |
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_1img/mengnalisha.jpg" width="100"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png" width="200"> | | 1girl，elegent，smiles，from elegent to spotlight, dark to shining|
 
 
 ## Video2Video
