@@ -41,9 +41,7 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 | --- | --- | --- | --- |
 | ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/18.jpg) |  | 1girl，elegent，smiles，Gentle Autumn Sunshine |
 | ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png) |  | 1girl，elegent，smiles，shininglight |
-| ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_1img/mengnalisha.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png) |  
-![26s3](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/beb3f4f7-fce1-4505-931a-e85dcf51a287)
-| 1girl，elegent，smiles，from elegent to spotlight, dark to shining|
+| ![first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_1img/mengnalisha.jpg) | ![end](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png) | ![26s3](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/beb3f4f7-fce1-4505-931a-e85dcf51a287) | 1girl，elegent，smiles，from elegent to spotlight, dark to shining|
 
 ## Video2Video
 ### 原理与功能
