@@ -55,9 +55,6 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/ring_3644_s2.gif" width="400"> |  <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/1591ccbe-b537-4165-97ea-d9ca514e8dae" width="400"> | [原视频链接](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/ring_3644.gif)|
 
 
-![36s3](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/1591ccbe-b537-4165-97ea-d9ca514e8dae)
-
-
 # 分支安装
 ## 已安装EasyPhoto
 如您已经下载并体验了EasyPhoto插件的人脸版本（main），您可进入EasyPhoto 安装目录进行分支的切换来使用（或者备份原来文件夹，然后走未安装的方案重装）：
