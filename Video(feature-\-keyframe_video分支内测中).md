@@ -52,9 +52,10 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 | src | output | link |
 | --- | --- | --- | 
 | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/luomajiari_2530_3s.gif" width="400"> |  <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/33s.gif" width="400"> | [原视频链接](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/luomajiari_2530.gif)|
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/ring_3644_s2.gif" width="400"> |  <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/36s3.gif" width="400"> | [原视频链接](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/ring_3644.gif)|
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/ring_3644_s2.gif" width="400"> |  <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/1591ccbe-b537-4165-97ea-d9ca514e8dae" width="400"> | [原视频链接](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2videos/ring_3644.gif)|
 
 
+![36s3](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/1591ccbe-b537-4165-97ea-d9ca514e8dae)
 
 
 # 分支安装
