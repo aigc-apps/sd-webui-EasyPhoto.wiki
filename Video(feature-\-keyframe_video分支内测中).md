@@ -23,7 +23,7 @@ PS:如果你不熟悉分支安装，可以跳到文末的 #分支安装说明，
 3. 在重绘后的结果上，逐帧进行EasyPhoto的后处理，提升人脸的美观度和全局的和谐程度
 
 ### 文到视频UI介绍
-[t2i_UI](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/t2i_ui.png)
+![t2i_UI](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/t2i_ui.png)
 
 ### 结果展示
 
