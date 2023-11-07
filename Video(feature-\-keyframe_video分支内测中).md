@@ -24,9 +24,10 @@ PS:如果你不熟悉分支安装，可以跳到[#分支安装说明](# 分支�
 
 ### 结果展示
 
-| GIF | prompt |
+| GIF | video prompt |
 | --- | --- |
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="400"> | 1girl, smile, elegent|
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/40s3.gif" width="400"> | A realistic upper-body portrait of a girl sitting at a street corner during a festive evening. She is wearing a casual T-shirt and her expression is one of happiness as she smiles at the viewer, conveying a sense of holiday cheer. The scene is illuminated by the soft glow of street lights and festive decorations, adding a warm and inviting ambiance. The focus is on the girl with a shallow depth of field, highlighting her features and the joyful twinkle in her eyes, while the background buzz of the city adds a dynamic yet cozy backdrop. |
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/00004.gif" width="400">| A realistic portrait of a girl on a rainy night, captured mid-stride as she walks along a glistening urban street. She's wearing a waterproof jacket and rain boots, embodying a modern, casual style. The girl glances over her shoulder, offering a gentle, enigmatic smile to the viewer. The scene is steeped in the ambiance of a 'rainy night melody,' with the raindrops creating a rhythmic pattern on the ground and the city lights softly blurred in the background. The depth of field is shallow, focusing on the girl's features, as the rain adds a layer of texture and the street lights cast a dramatic yet warm glow, enhancing the cinematic quality of the moment. |
 
 
 ## Image2Video
@@ -34,10 +35,6 @@ PS:如果你不熟悉分支安装，可以跳到[#分支安装说明](# 分支�
 #### 单图模式
 * 与Text2Video类似，不同的是用户会输入一张图作为封面图，然后将Text2Video.1使用文本生成视频，改为使用输入图片作为初始的init_latent并指定一定系数的随机衰减构成[init_latent,...]构成初始化的潜变量，结合文本prompt监督，生成Text2Video.1的视频。
 
-| first | GIF | prompt |
-| --- | --- | --- |
-|[first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/00004.gif) | - | A realistic upper-body portrait of a girl sitting at a street corner during a festive evening. She is wearing a casual T-shirt and her expression is one of happiness as she smiles at the viewer, conveying a sense of holiday cheer. The scene is illuminated by the soft glow of street lights and festive decorations, adding a warm and inviting ambiance. The focus is on the girl with a shallow depth of field, highlighting her features and the joyful twinkle in her eyes, while the background buzz of the city adds a dynamic yet cozy backdrop.|
-|[first](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/40s3.gif) | - | A realistic upper-body portrait of a girl sitting at a street corner during a festive evening. She is wearing a casual T-shirt and her expression is one of happiness as she smiles at the viewer, conveying a sense of holiday cheer. The scene is illuminated by the soft glow of street lights and festive decorations, adding a warm and inviting ambiance. The focus is on the girl with a shallow depth of field, highlighting her features and the joyful twinkle in her eyes, while the background buzz of the city adds a dynamic yet cozy backdrop.|
 
 #### 首尾图模式
 * 与单图模式类似，但需要传首尾图，修改了潜变量的初始化，从单图的init_latent 变成首图和尾图的插值 构成的 [init_latent, ... ,end_latent]作为初始化。从而能生成连贯的从初始图到输出图的变化视频，
