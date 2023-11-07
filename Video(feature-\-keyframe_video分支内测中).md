@@ -5,7 +5,7 @@
 * Image2Video ：使用指定user_id + 模板图片 + 描述， 进行人脸图片的动态视频生成。
 * Video2Video ：使用指定user_id 完成视频换脸
 
-PS:如果你不熟悉分支安装，可以跳到[#分支安装说明](# 分支安装说明)，查询具体安装方案，使用该功能默认用户已经完成了EasyPhoto人脸模型的训练。
+PS:如果你不熟悉分支安装，可以跳到文末的 #分支安装说明，查询具体安装方案，使用该功能默认用户已经完成了EasyPhoto人脸模型的训练。
 
 ## 启动项 **必须打开 --xformers 启动项，否则24G显存都会爆**
 
@@ -21,6 +21,9 @@ PS:如果你不熟悉分支安装，可以跳到[#分支安装说明](# 分支�
 1. 在Text2Video功能中,我们首先使用(AnimateDiff设置的SD模型 + mm_sd_v15_v2.ckpt(Animate运动先验模型))，以及用户设定的prompt 和 AnimateDiff相关参数，生成一段顺滑的带有人脸的视频。
 2. 在生成的视频上逐帧进行EasyPhoto的前处理，然后对视频按照AnimateDiff的设置，使用 (EP选择的SD模型 + AnimateDiff priormodel + UserLora) 进行视频片段上的人脸重绘，用于和指定ID足够相似的顺滑的人脸。
 3. 在重绘后的结果上，逐帧进行EasyPhoto的后处理，提升人脸的美观度和全局的和谐程度
+
+### 文到视频UI介绍
+[t2i_UI](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/t2i_ui.png)
 
 ### 结果展示
 
