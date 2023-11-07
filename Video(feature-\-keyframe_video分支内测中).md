@@ -41,7 +41,8 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/bbb7e5a5-26bf-49
 | --- | --- | --- | --- |
 | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="400"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/18.jpg" width="400"> | <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/0a29d8c2-8ba0-47b8-8a62-c8332fab12e7" width="400"> | 1girl，elegent，smiles，Gentle Autumn Sunshine |
 | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/1.jpg" width="400"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png" width="400"> | <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/beb3f4f7-fce1-4505-931a-e85dcf51a287" width="400"> | 1girl，elegent，smiles，shininglight |
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_1img/mengnalisha.jpg" width="400"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png" width="400"> | | 1girl，elegent，smiles，from elegent to spotlight, dark to shining|
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_1img/mengnalisha.jpg" width="400"> | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/img2video_2imgs/maonv.png" width="400"> | ![29s3](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/5bd323aa-a2e4-4a53-b9e3-b5d6c2730543) | 1girl，elegent，smiles，from elegent to spotlight, dark to shining|
+
 
 
 ## Video2Video
