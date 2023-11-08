@@ -31,7 +31,7 @@ PS:如果你不熟悉分支安装，可以跳到文末的 #分支安装说明，
 | --- | --- |
 | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/40s3.gif" width="400"> | A realistic upper-body portrait of a girl sitting at a street corner during a festive evening. She is wearing a casual T-shirt and her expression is one of happiness as she smiles at the viewer, conveying a sense of holiday cheer. The scene is illuminated by the soft glow of street lights and festive decorations, adding a warm and inviting ambiance. The focus is on the girl with a shallow depth of field, highlighting her features and the joyful twinkle in her eyes, while the background buzz of the city adds a dynamic yet cozy backdrop. |
 | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/00004.gif" width="400">| A realistic portrait of a girl on a rainy night, captured mid-stride as she walks along a glistening urban street. She's wearing a waterproof jacket and rain boots, embodying a modern, casual style. The girl glances over her shoulder, offering a gentle, enigmatic smile to the viewer. The scene is steeped in the ambiance of a 'rainy night melody,' with the raindrops creating a rhythmic pattern on the ground and the city lights softly blurred in the background. The depth of field is shallow, focusing on the girl's features, as the rain adds a layer of texture and the street lights cast a dramatic yet warm glow, enhancing the cinematic quality of the moment. |
-
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/00008.gif" width="400">| A realistic portrait of a girl on a rainy night, captured mid-stride as she walks along a glistening urban street. |
 
 ## Image2Video
 ### 原理与功能
