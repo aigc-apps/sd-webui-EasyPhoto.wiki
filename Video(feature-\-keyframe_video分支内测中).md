@@ -37,6 +37,9 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/4e00e1e8-ac03-45
 #### 单图模式
 * 与Text2Video类似，不同的是用户会输入一张图作为封面图，然后将Text2Video.1使用文本生成视频，改为使用输入图片作为初始的init_latent并指定一定系数的随机衰减构成[init_latent,...]构成初始化的潜变量，结合文本prompt监督，生成Text2Video.1的视频。
 
+### 图到视频UI
+
+![i2v_UI](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/i2v_ui.png)
 
 #### 首尾图模式
 * 与单图模式类似，但需要传首尾图，修改了潜变量的初始化，从单图的init_latent 变成首图和尾图的插值 构成的 [init_latent, ... ,end_latent]作为初始化。从而能生成连贯的从初始图到输出图的变化视频，
@@ -52,6 +55,13 @@ https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/4e00e1e8-ac03-45
 ## Video2Video
 ### 原理与功能
 * 原理与Text2Video相同，去掉了使用AnimateDiff生成视频的步骤1，直接进行步骤2/3， 有一些原视频太大，我们不得不做一些压缩，用户可以下载原链接自行比较，网页做示意用。
+
+### 图到视频UI
+
+![v2v_UI](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/v2v_ui.png)
+
+
+### 结果展示
 
 | output | src | link |
 | --- | --- | --- | 
