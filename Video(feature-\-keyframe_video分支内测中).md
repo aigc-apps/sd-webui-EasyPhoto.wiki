@@ -22,26 +22,14 @@ PS:如果你不熟悉分支安装，可以跳到文末的 #分支安装说明，
 2. 在生成的视频上逐帧进行EasyPhoto的前处理，然后对视频按照AnimateDiff的设置，使用 (EP选择的SD模型 + AnimateDiff priormodel + UserLora) 进行视频片段上的人脸重绘，用于和指定ID足够相似的顺滑的人脸。
 3. 在重绘后的结果上，逐帧进行EasyPhoto的后处理，提升人脸的美观度和全局的和谐程度
 
+需要注意的是 我们文到视频的能力完全由参考的AnimateDiff的能力决定。
+
 ### 文到视频UI介绍
 ![t2i_UI](http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/t2i_ui.png)
 
 ### 结果展示
 
-| GIF | video prompt |
-| --- | --- |
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/40s3.gif" width="400"> | A realistic upper-body portrait of a girl sitting at a street corner during a festive evening. She is wearing a casual T-shirt and her expression is one of happiness as she smiles at the viewer, conveying a sense of holiday cheer. The scene is illuminated by the soft glow of street lights and festive decorations, adding a warm and inviting ambiance. The focus is on the girl with a shallow depth of field, highlighting her features and the joyful twinkle in her eyes, while the background buzz of the city adds a dynamic yet cozy backdrop. |
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/00004.gif" width="400">| A realistic portrait of a girl on a rainy night, captured mid-stride as she walks along a glistening urban street. She's wearing a waterproof jacket and rain boots, embodying a modern, casual style. The girl glances over her shoulder, offering a gentle, enigmatic smile to the viewer. The scene is steeped in the ambiance of a 'rainy night melody,' with the raindrops creating a rhythmic pattern on the ground and the city lights softly blurred in the background. The depth of field is shallow, focusing on the girl's features, as the rain adds a layer of texture and the street lights cast a dramatic yet warm glow, enhancing the cinematic quality of the moment. |
-| <img src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/60911a8f-d8a7-449a-8f72-d488c92f8c63" width="400"> | A realistic portrait of a girl on a rainy night, captured mid-stride as she walks along a glistening urban street. |
-| https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/d49b8479-0770-4ab7-87f1-cfdf84551f63 | A realistic portrait of a girl smile, beside the lake. |
-
-
 https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/4e00e1e8-ac03-4576-be42-f746c9dcbc9c
-
-
-
-
-
-
 
 
 ## Image2Video
