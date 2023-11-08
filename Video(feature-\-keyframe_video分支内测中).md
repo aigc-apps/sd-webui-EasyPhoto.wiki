@@ -35,6 +35,9 @@ PS:如果你不熟悉分支安装，可以跳到文末的 #分支安装说明，
 | https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/d49b8479-0770-4ab7-87f1-cfdf84551f63 | A realistic portrait of a girl smile, beside the lake. |
 
 
+https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/4e00e1e8-ac03-4576-be42-f746c9dcbc9c
+
+
 
 
 
