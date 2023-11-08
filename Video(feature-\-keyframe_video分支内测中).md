@@ -34,7 +34,7 @@ PS:如果你不熟悉分支安装，可以跳到文末的 #分支安装说明，
 | --- | --- |
 | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/51s3.gif" width="400"> | upper-body, look at viewer, 1girl, wear white dress, besides lake, smiles,  Autumn Atmosphere,  black eyes, black hair, (cowbody shot, realistic), daytime, f32 |
 | <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/53s3.gif" width="400"> | upper-body, look at viewer, 1girl, wear white dress, In the room, luxurious lighting, laser light effects, black eyes, black hair, (cowbody shot, realistic), daytime, f32 |
-| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/53s3.gif" width="400"> | upper-body, look at viewer, 1girl, wear white dress, black eyes, black hair, Sitting by the edge of the grass, warm sunlight, half-body, illuminated，(cowbody shot, realistic), daytime, f32 |
+| <img src="http://pai-vision-data-hz.oss-accelerate.aliyuncs.com/easyphoto/data/video/text2video/55s3.gif" width="400"> | upper-body, look at viewer, 1girl, wear white dress, black eyes, black hair, Sitting by the edge of the grass, warm sunlight, half-body, illuminated，(cowbody shot, realistic), daytime, f32 |
 
 ## Image2Video
 ### 原理与功能
