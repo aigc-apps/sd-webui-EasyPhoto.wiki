@@ -12,6 +12,6 @@ Welcome to the sd-webui-EasyPhoto wiki!
 
 5. We are trying to extend EasyPhoto to any ID, such as clothing, animals, etc., without limiting it to faces. Please refer to [AnyID](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/AnyID%E2%80%90LoraInpaintForAnyThing) for related content
 
-6. We are already support Video inference. We can perform text2video, image2video, and video2video with same face id without more traning! More detailed is show in [Video Generation](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SDXL).
+6. We are already support Video inference. We can perform text2video, image2video, and video2video with same face id without more traning! More detailed is show in [Video Generation](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/Video).
 
 7. If you want to directly access EasyPhoto's API service, you can refer to our [SAAS-Aliyun](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SAAS%E2%80%90Aliyun) interface for configuration.
