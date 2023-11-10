@@ -1,19 +1,17 @@
 Welcome to the sd-webui-EasyPhoto wiki!
 
-## 1.FAQ
-Read [FAQ](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/FAQ) Here!
+🦜 EasyPhoto is a Webui UI plugin for generating AI portraits that can be used to train digital doppelgangers relevant to you.
 
-## 2.Training Accelerator
-Read [Training Accelerator](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/%E8%BF%9B%E9%98%B6%E6%96%87%E6%A1%A3%E2%80%90%E8%AE%AD%E7%BB%83%E5%8A%A0%E9%80%9F) Here!
+1. If you encounter any problems during use, please consult the [FAQ](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/FAQ) as soon as possible. Some common problem can be solved according to FAQ.
 
-## 3.Infer Acclerator
-Read [Infer Accelerator](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/%E8%BF%9B%E9%98%B6%E6%96%87%E6%A1%A3%E2%80%90%E9%A2%84%E6%B5%8B%E5%8A%A0%E9%80%9F) Here!
+2. If you feel that the training speed is slow, you can check the [Training Accelerator](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/%E8%BF%9B%E9%98%B6%E6%96%87%E6%A1%A3%E2%80%90%E8%AE%AD%E7%BB%83%E5%8A%A0%E9%80%9F) method to improve the training speed.
 
-## 4.SDXL-Training
-Read [SDXL-training](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SDXL) Here!
+3. If you feel that the inference speed is slow, you can check the [Infer Accelerator](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/%E8%BF%9B%E9%98%B6%E6%96%87%E6%A1%A3%E2%80%90%E9%A2%84%E6%B5%8B%E5%8A%A0%E9%80%9F) method to improve the training speed.
 
-## 5.Aliyun-SAAS
-Read [SAAS-Aliyun](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SAAS%E2%80%90Aliyun) Here!
+4. We are already support SDXL-training and inference, more detailed is show in [SDXL](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SDXL).
 
-## 6.AnyID
-Read [AnyID](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/AnyID%E2%80%90LoraInpaintForAnyThing) Here!
+5. We are trying to extend EasyPhoto to any ID, such as clothing, animals, etc., without limiting it to faces. Please refer to [AnyID](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/AnyID%E2%80%90LoraInpaintForAnyThing) for related content
+
+6. We are already support Video inference. We can perform text2video, image2video, and video2video with same face id without more traning! More detailed is show in [Video Generation](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SDXL).
+
+7. If you want to directly access EasyPhoto's API service, you can refer to our [SAAS-Aliyun](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SAAS%E2%80%90Aliyun) interface for configuration.
