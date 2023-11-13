@@ -74,17 +74,4 @@ PS:如果你不熟悉分支安装，可以跳到文末的 #分支安装说明，
 
 
 # 分支安装
-## 已安装EasyPhoto
-如您已经下载并体验了EasyPhoto插件的人脸版本（main），您可进入EasyPhoto 安装目录进行分支的切换来使用（或者备份原来文件夹，然后走未安装的方案重装）：
-进入EasyPhoto插件所在目录
-```bash
-git branch -a
-git fetch origin
-git checkout -b feature/keyframe_video remotes/origin/feature/keyframe_video
-```
-
-## 未安装EasyPhoto
-- 【方式1】从WebUI 的网址下载安装。
-![video](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/64d3ff82-12bb-4a78-bce6-ce1da533e6e7)
-- 【方式2】手动下载 EasyPhoto feature/keyframe_video 代码文件包，并放置到相关文件夹。
-![download](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/11889926/a6f5b82a-61f3-4ca6-9fd5-57eab76bc81b)
+Video分支已经merge进main，直接安装最新版EasyPhoto即可。
