@@ -164,6 +164,7 @@ stable-diffusion-webui/outputs/easyphoto-user-id-infos/{user\_id}/user\_weights/
 答：这是一个算法问题，可以通过修改一些参数缓解，具体参考https://github.com/aigc-apps/sd-webui-EasyPhoto/issues/177 讨论
 
 ### 11、总共需要多少权重，以及他们的作用
+HuggingFace 模型地址： https://huggingface.co/alibaba-pai/pai-easyphoto/tree/main
 单页可能未显示完全，可以往右边拉。
 答：
 |  权重名  |  作用  |  下载地址  |  放置位置  |
