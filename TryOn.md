@@ -78,5 +78,5 @@ Step5:  单击Start Try on 按钮可执行虚拟试衣的过程
 
 <img width="629" alt="DD8AFEB2-F4F1-43F5-A572-E36ED23ACAAB" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/31bdce42-f12a-449b-bd2b-e9e518972d56">
 
-- 您可单击生成结果下方的 📷 图标，来将生成结果发送给Photo Inference 进一步进行人像调整。或单击 🖼️ (img2img), 🎨️ (inpaint) 在相应面板中对图像细节进行进一步的地优化。
+- 您可单击生成结果下方的 📷 图标，来将生成结果发送给Photo Inference 进一步进行人像调整。或单击 🖼️ (img2img), 🎨️ (inpaint) 在相应面板中对图像细节进行进一步优化。
 <img width="408" alt="F5B039A2-4DAA-4E8F-A7CB-D67B29F3B657" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/e86dea2e-4e1b-4c5b-b17a-16359e32da99">
