@@ -10,7 +10,7 @@ Welcome to the sd-webui-EasyPhoto wiki!
 
 4. We are already support SDXL-training and inference, more detailed is show in [SDXL](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/SDXL).
 
-5. We are trying to extend EasyPhoto to any ID, such as clothing, animals, etc., without limiting it to faces. Please refer to [AnyID](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/AnyID%E2%80%90LoraInpaintForAnyThing) for related content. 
+5. We are trying to extend EasyPhoto to any ID, such as clothing, animals, etc., without limiting it to faces. Please refer to [AnyID](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/AnyID%E2%80%90LoraInpaintForAnyThing) for related content. For a simple use of virtual tryon, please refer to [TryOn] which can be easily used in EasyPhoto (main) without being specifically installed.
 
 6. We are already support Video inference. We can perform text2video, image2video, and video2video with same face id without more traning! More detailed is show in [Video Generation](https://github.com/aigc-apps/sd-webui-EasyPhoto/wiki/Video).
 
