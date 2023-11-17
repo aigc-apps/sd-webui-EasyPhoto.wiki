@@ -74,7 +74,9 @@ Step5:  单击Start Try on 按钮可执行虚拟试衣的过程
 - 若所设置的userid 及训练步数对应的模型不存在，将首先训练一个当前衣服的LoRA模型。
   - A10 显卡，200 steps 大约需要1min左右。
 - 最后生成的结果，从左往右依次为inpaint结果，inpaint+边缘优化，匹配的中间结果
+
 <img width="629" alt="DD8AFEB2-F4F1-43F5-A572-E36ED23ACAAB" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/31bdce42-f12a-449b-bd2b-e9e518972d56">
+
   - 算法将优化匹配一个最优的贴图方式，您也可以关闭optimize_angle_and_ratio 通过手动调节angle, ratio来直观的调整效果。
 - 您可单击生成结果下方的 📷 图标，来将生成结果发送给Photo Inference 进一步进行人像调整。或在sdwebui的img2img 🖼️ ,inpaint🎨️ 面板中对图像细节进行进一步的地优化。
 <img width="408" alt="F5B039A2-4DAA-4E8F-A7CB-D67B29F3B657" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/e86dea2e-4e1b-4c5b-b17a-16359e32da99">
