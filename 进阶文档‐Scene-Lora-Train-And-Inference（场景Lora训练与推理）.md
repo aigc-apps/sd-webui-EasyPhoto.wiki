@@ -38,9 +38,10 @@
 - 如果是自己训练场景Lora，刚训练的Lora不会自动加载，需要点击右边的刷新按钮进行刷新。
 
 ### 2、训练说明
+#### a、数据集准备
 训练可以以[极简风(Minimalism)](https://pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com/webui/Minimalism.zip)为例进行第一次训练，后面按照类似的方式进行图片准备即可。
 
-#### a、训练步骤
+#### b、训练步骤
 场景Lora的训练界面与人物训练界面类似，可以通过选择The Type of Lora进行修改，选择Train Scene Lora即可，选择后一些训练参数会自动更新。
 
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/ec496d35-69dd-4017-b48a-ab16f9102d76)
@@ -60,7 +61,7 @@
 
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/aa129504-6bf3-4947-b9df-bb8cfbcb51a1)
 
-#### b、训练注意事项
+#### c、训练注意事项
 - 请上传大概15-20张图片进行训练，太少的图片容易导致场景Lora过拟合，导致效果不好。
 - 上传的场景模板需要包含人物与人像，不然无法自动检测与裁剪。
 - 尽量不要在训练图片中包含手部，因为Stable Diffusion画手画不好，容易导致出图质量低。
