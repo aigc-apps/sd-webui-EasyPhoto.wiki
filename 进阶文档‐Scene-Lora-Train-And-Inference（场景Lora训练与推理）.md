@@ -1,15 +1,16 @@
-## 1、为什么要训练场景Lora
+## 一、为什么要训练场景Lora
 此前EP更多关注在有模板的人像替换上，但这种情况下，模版的变化是非常小的，但许多用户期待可以**基于一套已有的模板**，可以**生成一套多变的其它模板**。
 
 **场景Lora的训练**用于支持**用户对多变场景模板的需求**，用户可以通过**上传一套同类型的已有的模板，然后训练一个场景的Lora**。
 
 **在使用时，EP会基于该Lora进行文生图，然后再进行EP的链路，获得指定场景下的AI写真图片**。
 
-## 2、效果展示
+## 二、效果展示
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/452ebbb9-edde-484a-bb6c-22594af11e9a)
 
-## 3、使用说明
-### a、预测说明
+## 三、使用说明
+### 1、预测说明
+#### a、预测步骤
 场景Lora选项在一开始的时候是折叠的，可以通过点击打开：
 
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/ec1c66ab-7e8d-4ac3-bd3b-9e5fc81819f0)
@@ -30,7 +31,16 @@
 
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/f442549f-75bf-4602-903a-4804188452cd)
 
-### b、训练界面
+#### b、预测注意事项
+- 初次点击预设的场景Lora会进行下载，看起来好像卡了一样，这个不碍事。
+- 点击场景Lora会自动填充prompt与scene id，如果期望与场景Lora最大程度的相像，尽量不修改prompt与scene id。
+- 如果想取消场景Lora的应用，可以选择none。
+- 如果是自己训练场景Lora，刚训练的Lora不会自动加载，需要点击右边的刷新按钮进行刷新。
+
+### 2、训练说明
+训练可以以[极简风(Minimalism)](https://pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com/webui/Minimalism.zip)为例进行第一次训练，后面按照类似的方式进行图片准备即可。
+
+#### a、训练步骤
 场景Lora的训练界面与人物训练界面类似，可以通过选择The Type of Lora进行修改，选择Train Scene Lora即可，选择后一些训练参数会自动更新。
 
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/ec496d35-69dd-4017-b48a-ab16f9102d76)
@@ -50,4 +60,7 @@
 
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/aa129504-6bf3-4947-b9df-bb8cfbcb51a1)
 
-
+#### b、训练注意事项
+- 请上传大概15-20张图片进行训练，太少的图片容易导致场景Lora过拟合，导致效果不好。
+- 上传的场景模板需要包含人物与人像，不然无法自动检测与裁剪。
+- 尽量不要在训练图片中包含手部，因为Stable Diffusion画手画不好，容易导致出图质量低。
