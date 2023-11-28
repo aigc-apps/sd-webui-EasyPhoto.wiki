@@ -29,7 +29,8 @@ Step1: 进入EasyPhoto所在目录，键入git branch -a 查看本地及远程�
 ```bash
 git branch -a
 ```
-![git1](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/git1.png)
+<img width="1002" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/e5abb9fd-511f-493b-a4e5-b79e679da9be">
+
 
 若没有anyid 分支，请键入 git feth origin 拉取远程分支
 
@@ -42,7 +43,8 @@ Step2: 切换分支
 ```
  git checkout -b anyid remotes/origin/anyid
 ```
-![git2](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/git2.png)
+<img width="1176" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/c76af789-012f-4570-a8f5-6602151e9213">
+
 
 ##### 2. 安装LightGlue
 
@@ -60,7 +62,8 @@ python -m pip install -e .
 - 如windows环境未安装wget / unzip 命令，请手动下载并解压上方链接的zip包，在所用的python环境下，终端进入刚才解压的文件夹的目录，并 运行 python -m pip install -e . 命令。
 
 - 秋叶安装包，单机右上角的启动命令提示符来进入终端。
-![qiuye](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/qiuye.png)
+<img width="1012" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/08ad077b-902e-4c0b-a0da-b86a5baa297e">
+
 
 **执行完上述步骤后启动WebUI即可。**
 
@@ -68,14 +71,16 @@ python -m pip install -e .
   - superpoint_v1.pth: https://pai-vision-data-sh.oss-cn-shanghai.aliyuncs.com/aigc-data/easyphoto/models/superpoint_v1.pth
   - superpoint_lightglue.pth: https://pai-vision-data-sh.oss-cn-shanghai.aliyuncs.com/aigc-data/easyphoto/models/superpoint_lightglue.pth
 
-![download](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/download.png)
+<img width="790" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/1849e0d9-3400-4a8a-8b77-a3d6d509ef68">
+
 
 #### 未安装EasyPhoto
 
 ##### 1. 安装AnyId
 
 - 【方式1】从WebUI 的网址下载安装
-![install](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/install.png)
+<img width="1310" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/c441ba1c-852f-4e64-b124-d0ca85837d94">
+
 - 【方式2】手动下载 EasyPhoto 代码文件包，并参考上面的步骤切换到anyid分支
 
 ##### 2. 安装LightGlue
@@ -94,7 +99,8 @@ AnyID仍遵循EasyPhoto中的LoRA训练+ControlNet-based inpaint 链路。
 
 ##### Main 图片示例
 
-![main-case](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/main-case.png)
+<img width="1012" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/83f5c81a-c309-413c-b5d5-82b7246ed5e6">
+
 
 #### 推理
 
