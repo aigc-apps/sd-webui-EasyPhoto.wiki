@@ -12,8 +12,8 @@ PS: EasyPhoto 中的TryOn为anyid分支的简化版本，其为了方便您在�
 
 
 ## UI 简介
-下图是Virtua TryOn的翻译简介。
-<img width="1719" alt="ui" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/aaeacfae-20d2-4405-8e79-8dfdc547ad27">
+下图是Virtual TryOn的翻译简介。
+<img width="1729" alt="ui" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/8efd6ed0-1e53-4733-8048-9084b0971d74">
 
 
 # 功能说明
@@ -37,8 +37,7 @@ Step2:   对需要替换的区域进行标记。
 
 Step3:  选择一张参考的衣物图片。
 
-请注意，所上传的参考图片需尽可能的仅包含完整/正面的主体信息。
-![main-case](https://github.com/aigc-apps/sd-webui-EasyPhoto/blob/anyid/images/main-case.png)
+请注意，所上传的参考图片需尽可能的仅包含完整/正面的主体信息，切衣服尽量平整。
 
 您有以下两种方式，进行参考图片的选择。
 
