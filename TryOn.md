@@ -13,7 +13,7 @@ PS: EasyPhoto 中的TryOn为anyid分支的简化版本，其为了方便您在�
 
 ## UI 简介
 下图是Virtual TryOn的翻译简介。
-<img width="1729" alt="ui" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/8efd6ed0-1e53-4733-8048-9084b0971d74">
+![1701686068452-4b57d414-1306-4eab-857d-32e280283772](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/91b02dcd-4f99-4a3f-985a-1f50a18399d0)
 
 
 # 功能说明
