@@ -34,10 +34,13 @@ Step1：上传一张模版图片（或在Gallery中选择一张模版图片）�
 Step2:   对需要替换的区域进行标记。
 
 我们支持以下三种方式进行区域的标记
+
 - 点选（请注意，点选请点击至少两个点）。
 <img width="612" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/37f4fdd7-578a-463b-8641-b40bf8770518">
+
 - 框选（通过一个闭环标记一个大致的范围）
 <img width="612" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/db2a74cd-d098-4f91-b42c-a2ddc6bf86d0">
+
 - 直接在右边上传图像对应的mask
 ⚠️我们强烈推荐您通过右边的👀按钮来查看自动生成的mask，来确保生成链路的可靠性。
 
