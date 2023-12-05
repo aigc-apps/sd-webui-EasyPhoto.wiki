@@ -26,25 +26,32 @@ PS: EasyPhoto 中的TryOn为anyid分支的简化版本，其为了方便您在�
 
 ### 操作步骤
 
-Step1：上传一张模版图片。
+Step1：上传一张模版图片（或在Gallery中选择一张模版图片）。
 
 您可以直接上传一张自定义的（需要换衣）的模版图片。或在EasyPhoto中生成一张满意的人像写真后，单击 👔 图标 将人像写真发送至虚拟试衣界面中。
 <img width="877" alt="8AF728E3-6E9B-4D93-87A8-CDB1DB947C71" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/58d40ffd-2b76-44cf-9331-1f283d95aa56">
 
 Step2:   对需要替换的区域进行标记。
 
-在Advanced Option 选项卡中，勾选refine_mask (默认开启)，会对输入的mask进行优化，以更好的框选目标区域。如您想使用自己绘制的mask，请关闭该功能。
+我们支持以下三种方式进行区域的标记
+- 点选（请注意，点选请点击至少两个点）。
+<img width="612" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/37f4fdd7-578a-463b-8641-b40bf8770518">
+- 框选（通过一个闭环标记一个大致的范围）
+<img width="612" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/db2a74cd-d098-4f91-b42c-a2ddc6bf86d0">
+- 直接在右边上传图像对应的mask
+⚠️我们强烈推荐您通过右边的👀按钮来查看自动生成的mask，来确保生成链路的可靠性。
+
 
 Step3:  选择一张参考的衣物图片。
 
-请注意，所上传的参考图片需尽可能的仅包含完整/正面的主体信息，切衣服尽量平整。
+请注意，所上传的参考图片需尽可能的仅包含完整/正面的主体信息，且衣服尽量平整。
 
 您有以下两种方式，进行参考图片的选择。
 
 - 在cloth gallery选项卡中将保留历史已经获得的参考图片，单击其中的一张来进行选择。
 <img width="872" alt="0F369E4F-2195-4571-B339-3CB42DD9FD66" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/91b81abc-80b0-4b35-addf-2d3d3a3f5a59">
 
-- 在upload选项卡中上传一张新的参考图片，并指定该图片的userid来设置参考图片。
+- 在upload选项卡中上传一张新的参考图片，与Tempalate 一致的方式标记mask区域，并指定该图片的userid来设置参考图片。
 <img width="860" alt="8C84A3A7-4EF9-40F9-8303-420070F0DB92" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/33894038/fafaa89f-2015-4414-833d-38ee103ba28d">
 
   - 参考图片 将默认以 cloth\_{输入的userid}\_{train_steps}进行命名。
