@@ -72,8 +72,9 @@ Step4:  在Advanced Option中修改默认的参数。参数的含义如下：
 | Angle                       | 贴图角度（启用优化时，作为初值，禁用时直接用于贴图） 正数为顺时针旋转 | 0.0    |
 | Azimuth                     | 3d旋转角度 （请切换至AnyID使用本功能）                       | 0.0    |
 | Ratio                       | 贴图放缩比例（启用优化时，作为初值，禁用时直接用于贴图）     | 1.0    |
+| Dx                          | 贴图水平移动像素（向右为正）                            | 0.0    |
+| Dy                          | 贴图水平移动像素（向下为正）                            | 0.0    |
 | Batch Size                  | 出图数目                                                     | 1      |
-| Refine Input Mask           | 是否优化输入的Template mask                                  | True   |
 | Optimize Angle and Ratio    | 是否优化贴图旋转角度及比例（关闭时直接使用angle，ratio）     | True   |
 | Refine Boundry              | 是否优化边缘（开启后会对mask边界二次重绘）                   | True   |
 | Pure Image                  | Main是否为颜色/花纹简单图像（开启后，整体色调保持与main主体一致，关闭后将由ipa先生成参考图像，用于保持原图花纹） | True   |
