@@ -1,6 +1,9 @@
 ### 功能简介
 EasyPhoto 提供了属性编辑控制器（Attribute Edit Sliders）能够在保 ID 的前提下，控制生成人物（脸部）的属性（表情、五官和年龄等），从而解决在 Additional Prompt 中输入文本提示词控制效果弱的问题。
-该功能借鉴 Concept Sliders [1]，通过对比和解耦学习文本概念，以实现对生成人物（脸部）中对应属性的编辑，并保持其余属性不变。
+该功能借鉴 [Concept Sliders](https://github.com/rohitgandikota/sliders) [1]，通过对比和解耦学习文本概念，以实现对生成人物（脸部）中对应属性的编辑，并保持其余属性不变。使用的 UI 如下：
+
+![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/f0374706-9f13-4788-a0fb-26dd1a04700a)
+
 
 ### 使用说明
 + EasyPhoto 内置了编辑年龄和微笑等属性的控制器，命名方式为 `{attribute}_{sd1/sdxl}_sliders`。例如，在 SD1 模型编辑微笑属性的控制器 `smiling_sd1_sliders`。
@@ -16,4 +19,4 @@ EasyPhoto 提供了属性编辑控制器（Attribute Edit Sliders）能够在保
 
 
 ### 参考文献
-[1] Concept Sliders: LoRA Adaptors for Precise Control in Diffusion Models.
+[1] Gandikota, Rohit, et al. "Concept Sliders: LoRA Adaptors for Precise Control in Diffusion Models." arXiv preprint arXiv:2311.12092 (2023).
