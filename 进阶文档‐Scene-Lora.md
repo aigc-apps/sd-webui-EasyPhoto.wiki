@@ -42,7 +42,9 @@
 #### a、数据集准备
 训练可以以[极简风(Minimalism)](https://pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com/webui/Minimalism.zip)为例进行第一次训练，后面按照类似的方式进行图片准备即可。
 
-[Updated PR #351](https://github.com/aigc-apps/sd-webui-EasyPhoto/pull/351): 用户可以在上传训练图片和对应的文本描述。该功能适用于不同场景模板图片之间存在较大的差异，无法用固定文本去描述所有训练图片的情形。在预测阶段，会从训练的文本描述中随机选取一个填充在 Text2Photo Input Prompt 中。
+[Updated PR #351](https://github.com/aigc-apps/sd-webui-EasyPhoto/pull/351): 用户可以在上传训练图片和对应的文本描述（`.txt` 后缀，且文件名与对应的训练图片一致）。该功能适用于不同场景模板图片之间存在较大的差异，无法用固定文本去描述所有训练图片的情形。在预测阶段，会从训练的文本描述中随机选取一个填充在 Text2Photo Input Prompt 中。
+<img width="786" alt="image" src="https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/30763967/13439871-97b3-46a2-b885-e7dce5963797">
+
 
 
 #### b、训练步骤
