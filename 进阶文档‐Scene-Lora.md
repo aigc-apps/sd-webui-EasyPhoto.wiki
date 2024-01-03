@@ -42,17 +42,20 @@
 #### a、数据集准备
 训练可以以[极简风(Minimalism)](https://pai-aigc-photog.oss-cn-hangzhou.aliyuncs.com/webui/Minimalism.zip)为例进行第一次训练，后面按照类似的方式进行图片准备即可。
 
+[Updated PR #351](https://github.com/aigc-apps/sd-webui-EasyPhoto/pull/351): 用户可以在上传训练图片和对应的文本描述。该功能适用于不同场景模板图片之间存在较大的差异，无法用固定文本去描述所有训练图片的情形。在预测阶段，会从训练的文本描述中随机选取一个填充在 Text2Photo Input Prompt 中。
+
+
 #### b、训练步骤
 场景Lora的训练界面与人物训练界面类似，可以通过选择The Type of Lora进行修改，选择Train Scene Lora即可，选择后一些训练参数会自动更新。
 
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/ec496d35-69dd-4017-b48a-ab16f9102d76)
 
 **如下图所示，带框的参数是会自动出现与修改的，参数及其作用如下：**
-- Corresponding Prompts to the Template（与模板相关的描述）：必填，与训练图片相对应的描述，尽量描述每个训练相似的部分，以预设的Christmas_1为例，典型图片如图所示，此时她的提示词为：1girl, red sweater, antlers, candy_cane, cherry, christmas, christmas_ornaments, gift, gift_box, holly, long_hair, merry_christmas, ornament, reindeer, reindeer_costume, santa_costume, snow, snowflakes, wreath，基本包含了该训练图片的所有元素。
+- Corresponding Prompts to the Template（与模板相关的描述）：必填，与训练图片相对应的描述，尽量描述每个训练相似的部分，以预设的Christmas_1为例，典型图片如图所示，此时她的提示词为：1girl, red sweater, antlers, candy_cane, cherry, christmas, christmas_ornaments, gift, gift_box, holly, long_hair, merry_christmas, ornament, reindeer, reindeer_costume, santa_costume, snow, snowflakes, wreath，基本包含了该训练图片的所有元素。[Updated PR #351](https://github.com/aigc-apps/sd-webui-EasyPhoto/pull/351):  如果用户上传了训练图片对应的描述文件，则不用填写该栏。
 
 ![image](https://github.com/aigc-apps/sd-webui-EasyPhoto/assets/47347516/abcfa939-c06f-4540-a269-ee097efba02e)
 
-- crop ratio：默认为3，代表 **人脸裁剪时，附近背景的填充比例**。**值越大，人脸附近的背景越多；值越少，人脸附近的背景越少。为1时基本只包含人脸。**
+- crop ratio：默认为3，代表 **人脸裁剪时，附近背景的填充比例**。**值越大，人脸附近的背景越多；值越少，人脸附近的背景越少。为1时基本只包含人脸。** [Updated PR #351](https://github.com/aigc-apps/sd-webui-EasyPhoto/pull/351): crop ratio 小于 1 时，不会对用户上传的训练图片进行裁剪，从而能够在使用场景 Lora 推理时生成类似训练图片的背景以及服饰信息。
 - resolution：默认为768，代表 训练图片的分辨率，由于背景的内容一般比人脸更多，所以更高的分辨率可以取得更好的结果。
 - rank和network alpha：默认为256和128，相比与人像Lora，rank从128提升到256，可以训练更多的背景信息到Lora中，性能更好。
 
